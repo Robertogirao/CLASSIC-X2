@@ -1,17 +1,24 @@
-# CLASSIC-X2 — R6 · Molde de capas
+# CLASSIC-X2 — R7 · Bibliotecas de quadros elementais
 
-[Baixar atualização R6](Classic-X2-Molde-Capas-R6.zip) · [Kit para os próximos pedidos de capas](Kit-Capas-X2-v1.zip)
+[Baixar atualização R7](Classic-X2-Bibliotecas-Elementais-R7.zip)
 
-Com R5 instalada, feche o Unity e extraia a atualização R6 na raiz do projeto, onde fica Assets. Preserve os arquivos .meta. É ZIP comum: não usar Import Unity Package.
+Com R6 instalada, feche o Unity e extraia o ZIP na raiz do projeto, onde fica Assets. É ZIP comum, não Unity Package. Preserve os .meta.
 
-No Unity: **Pistas > Capas do molde X2**. Crie uma capa, edite as abas Capa X2/Telas/Pista/Eventos e use no torneio. As capas antigas continuam disponíveis. Nenhuma capa é selecionada automaticamente na instalação.
+## Usar
 
-Cada nova capa contém somente dados e artes em uma pasta própria. O menu permite exportar/importar e excluir com backup em Backups/CapasX2. A pasta privada não pode fornecer recursos a outra capa: mova recursos comuns para fora dela antes de excluir.
+- **Pistas > Elementos > Bibliotecas de quadros**: coleções independentes de FIRE, WATER, ICE, LIGHTNING, NATURE e EARTH.
+- Crie/salve uma pista pela Oficina WATER ou FIRE e clique em **Salvar e adicionar à biblioteca**.
+- Cada quadro tem cena, ativação e limites próprios. Remover o cadastro não apaga a cena.
+- O planejador escolhe o elemento e depois um quadro compatível antes do Play. A cena fica congelada no plano; não há novo sorteio durante a corrida.
+- O catálogo recebido não é substituído: o cadastro antigo é aproveitado com suas cenas/limites. Os elementos futuros continuam desativados e sem novas mecânicas.
+- Mais cenas de um elemento não aumentam seu peso no sorteio. As regras anteriores de repetição e a exceção do elemento único permanecem válidas.
 
-O kit separado contém guias de corrida/eliminação, limites JSON, modelo de paleta e prompt. Envie esse kit à IA nos próximos pedidos para limitar o trabalho ao visual, sem varredura do motor ou dos 75 quadros.
+Instruções e roteiro de teste: **BIBLIOTECAS-ELEMENTAIS-R7.md**, dentro do ZIP.
 
-**Validação:** compilação externa de 134 scripts contra as bibliotecas Unity 6000.4.11f1, sem erros; 121 verificações externas de limites, compatibilidade de identidades e pacotes/backup. Unity Editor, Play, AssetDatabase e Recorder ainda precisam da validação local. Os guias são desenhos técnicos, não capturas do jogo.
+Validação externa: compilação de 138 scripts contra bibliotecas Unity 6000.4.11f1; matriz de 3.840 planos; 1.920 comparações idênticas de Classic/Second Chance com R6; 26 casos de catálogo/migração. Sem execução do Unity Editor, cenas, Inspector, física, Play ou Recorder neste ambiente. A validação local continua necessária.
 
-Instruções, arquivos e roteiro curto de teste dentro de INSTALAR-R6.md no ZIP.
+## Capas e versões anteriores
 
-Versões anteriores preservadas: [R5 — layout nos 75 quadros](Classic-X2-Layout-75-Quadros-R5.zip). A R5 requer R3 e R4 já instaladas. Esta entrega não altera cenas, câmera, geometria, física, regras, áudio ou Recorder.
+[R6 — molde de capas](Classic-X2-Molde-Capas-R6.zip) · [Kit para próximos pedidos de capas](Kit-Capas-X2-v1.zip) · [R5 — layout nos 75 quadros](Classic-X2-Layout-75-Quadros-R5.zip)
+
+R7 requer R6; R6 requer R5; R5 requer R3/R4. As entregas anteriores permanecem no repositório. Esta atualização não inclui cenas, prefabs ou mudanças de câmera, física, áudio e Recorder.
