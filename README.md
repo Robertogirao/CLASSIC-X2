@@ -1,24 +1,29 @@
-# CLASSIC-X2 — R7 · Bibliotecas de quadros elementais
+# CLASSIC-X2 — Avengers Command e correção da base do molde
 
-[Baixar atualização R7](Classic-X2-Bibliotecas-Elementais-R7.zip)
+## 1. Corrigir a instalação do molde
 
-Com R6 instalada, feche o Unity e extraia o ZIP na raiz do projeto, onde fica Assets. É ZIP comum, não Unity Package. Preserve os .meta.
+[Baixar Classic-X2-Correcao-Molde-R6-1.zip](Classic-X2-Correcao-Molde-R6-1.zip)
 
-## Usar
+Com Unity fechado, extraia na raiz do projeto, onde fica Assets, escolhendo **SUBSTITUIR TODOS** os arquivos incluídos. É uma atualização comum da base: não importar pelo botão Importar ZIP de capa.
 
-- **Pistas > Elementos > Bibliotecas de quadros**: coleções independentes de FIRE, WATER, ICE, LIGHTNING, NATURE e EARTH.
-- Crie/salve uma pista pela Oficina WATER ou FIRE e clique em **Salvar e adicionar à biblioteca**.
-- Cada quadro tem cena, ativação e limites próprios. Remover o cadastro não apaga a cena.
-- O planejador escolhe o elemento e depois um quadro compatível antes do Play. A cena fica congelada no plano; não há novo sorteio durante a corrida.
-- O catálogo recebido não é substituído: o cadastro antigo é aproveitado com suas cenas/limites. Os elementos futuros continuam desativados e sem novas mecânicas.
-- Mais cenas de um elemento não aumentam seu peso no sorteio. As regras anteriores de repetição e a exceção do elemento único permanecem válidas.
+Sincroniza os arquivos visuais que precisam trabalhar juntos, incluindo ZappyVisual.Capa. Preserva a R7, os quadros, o catálogo, as paletas .asset, as regras, câmera e física. Instruções e manifesto dentro do ZIP.
 
-Instruções e roteiro de teste: **BIBLIOTECAS-ELEMENTAIS-R7.md**, dentro do ZIP.
+O CS0117 foi reproduzido externamente ao combinar a versão antiga de ZappyVisual com os componentes do molde. Com a base sincronizada, a compilação externa de 138 scripts contra bibliotecas Unity 6000.4.11f1 passou sem erros. A instalação no projeto do usuário ainda precisa da confirmação no Unity.
 
-Validação externa: compilação de 138 scripts contra bibliotecas Unity 6000.4.11f1; matriz de 3.840 planos; 1.920 comparações idênticas de Classic/Second Chance com R6; 26 casos de catálogo/migração. Sem execução do Unity Editor, cenas, Inspector, física, Play ou Recorder neste ambiente. A validação local continua necessária.
+## 2. Instalar a capa aprovada
 
-## Capas e versões anteriores
+[Baixar Capa-Avengers-Command-X2.zip](Capa-Avengers-Command-X2.zip)
 
-[R6 — molde de capas](Classic-X2-Molde-Capas-R6.zip) · [Kit para próximos pedidos de capas](Kit-Capas-X2-v1.zip) · [R5 — layout nos 75 quadros](Classic-X2-Layout-75-Quadros-R5.zip)
+Depois da correção, abra o Unity e aguarde a compilação. Vá a **Pistas > Capas do molde X2 > Importar ZIP de capa**, escolha este ZIP, selecione Avengers-Command e clique em **Usar no torneio**.
 
-R7 requer R6; R6 requer R5; R5 requer R3/R4. As entregas anteriores permanecem no repositório. Esta atualização não inclui cenas, prefabs ou mudanças de câmera, física, áudio e Recorder.
+Identidade A aprovada para **50 Avengers Characters**: azul-escuro, titânio, luzes azuis e detalhes vermelhos. O pacote contém somente a pasta privada, quatro texturas, Paleta.asset e .meta; reutiliza fontes existentes. Remoção pelo mesmo gerenciador, com backup.
+
+[Instruções da capa](AVENGERS-COMMAND.md)
+
+## Próximas capas
+
+A base é instalada uma vez. Novos ZIPs do molde devem conter somente artes/fontes opcionais/dados privados e seus .meta. Nenhum novo enum, script por tema, cópia de ZappyVisual ou substituição do motor. O importador de capas rejeita arquivos de código e cenas.
+
+[Kit do molde](Kit-Capas-X2-v1.zip) · [R7 — bibliotecas elementais](Classic-X2-Bibliotecas-Elementais-R7.zip) · [R6 — molde de capas](Classic-X2-Molde-Capas-R6.zip) · [R5 — layout X2](Classic-X2-Layout-75-Quadros-R5.zip)
+
+Verificações da capa: arquivos, GUIDs/referências, fontes/glifos, dimensões, limites dos slots e integridade do ZIP. Não houve importação nativa, Play, Recorder ou capturas reais no Unity neste ambiente. Confira as telas e uma gravação no seu projeto.
