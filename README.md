@@ -1,13 +1,17 @@
-# CLASSIC X2 — Layout nos 75 quadros
+# CLASSIC-X2 — R6 · Molde de capas
 
-[Baixar atualização R5](https://raw.githubusercontent.com/Robertogirao/CLASSIC-X2/main/Classic-X2-Layout-75-Quadros-R5.zip)
+[Baixar atualização R6](Classic-X2-Molde-Capas-R6.zip) · [Kit para os próximos pedidos de capas](Kit-Capas-X2-v1.zip)
 
-Instale sobre o X2 com R3 e R4 já aplicadas. Saia do Play, feche o Unity e mescle **Assets** na raiz do projeto. Ao reabrir, o atualizador aplica o layout uma única vez nas cenas existentes e cria um backup em **Backups/CLASSIC-X2-R5**. Se houver alterações pendentes, salve as cenas e use **Pistas → Bolinhas grandes → Aplicar layout nos 75 quadros**.
+Com R5 instalada, feche o Unity e extraia a atualização R6 na raiz do projeto, onde fica Assets. Preserve os arquivos .meta. É ZIP comum: não usar Import Unity Package.
 
-O atualizador modifica somente campos da arena, câmera e suporte da largada. Preserva as peças, sensores e edições manuais do seu projeto. Mantém bolinhas 2×, 100 em 25 colunas × 4 fileiras, fileiras menores centralizadas, HUD à frente das bolinhas e faixa inferior da R4. Remove o letreiro central durante a corrida X2. O quadro 0 da abertura também acompanha o layout quando presente.
+No Unity: **Pistas > Capas do molde X2**. Crie uma capa, edite as abas Capa X2/Telas/Pista/Eventos e use no torneio. As capas antigas continuam disponíveis. Nenhuma capa é selecionada automaticamente na instalação.
 
-A linha da base é uma guia visual. As chegadas verdes/amarelas, retornos e demais sensores continuam nas posições e com as regras originais, para seu ajuste manual junto das peças. A verificação de obstrução da R4 permanece ativa. Pistas elementais WATER/FIRE não estão incluídas nesses 75 quadros.
+Cada nova capa contém somente dados e artes em uma pasta própria. O menu permite exportar/importar e excluir com backup em Backups/CapasX2. A pasta privada não pode fornecer recursos a outra capa: mova recursos comuns para fora dela antes de excluir.
 
-Validação externa: compilação de 129 scripts, aplicação C# sobre 76 cenas, preservação de edições manuais, 7.600 formações e 304 enquadramentos. A execução do instalador, a aparência e o Play real ainda precisam ser validados no Unity. Instruções e detalhes no LEIA-ME.txt do ZIP.
+O kit separado contém guias de corrida/eliminação, limites JSON, modelo de paleta e prompt. Envie esse kit à IA nos próximos pedidos para limitar o trabalho ao visual, sem varredura do motor ou dos 75 quadros.
 
-Versões anteriores: [base R3](https://raw.githubusercontent.com/Robertogirao/CLASSIC-X2/f1cf465779af62e2d8f8b17bb7f02e8c2b6ebbe4/Classic-X2-Arena-Horizontal-R3.zip) · [correção R4](https://raw.githubusercontent.com/Robertogirao/CLASSIC-X2/b444bf4829b3ad96c0c0b5fcfafd050a19cb6204/Classic-X2-Correcao-Largada-R4.zip).
+**Validação:** compilação externa de 134 scripts contra as bibliotecas Unity 6000.4.11f1, sem erros; 121 verificações externas de limites, compatibilidade de identidades e pacotes/backup. Unity Editor, Play, AssetDatabase e Recorder ainda precisam da validação local. Os guias são desenhos técnicos, não capturas do jogo.
+
+Instruções, arquivos e roteiro curto de teste dentro de INSTALAR-R6.md no ZIP.
+
+Versões anteriores preservadas: [R5 — layout nos 75 quadros](Classic-X2-Layout-75-Quadros-R5.zip). A R5 requer R3 e R4 já instaladas. Esta entrega não altera cenas, câmera, geometria, física, regras, áudio ou Recorder.
