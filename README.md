@@ -1,13 +1,11 @@
-# CLASSIC X2
+# CLASSIC X2 — Bolinhas 200%
 
-Versão experimental do Classic com bolinhas em 200%, formação automática e ranking mais baixo.
+[Baixar atualização corrigida R2](https://raw.githubusercontent.com/Robertogirao/CLASSIC-X2/main/Classic-X2-Bolinhas-200-R2.zip)
 
-[Baixar a atualização experimental](Classic-Bolinhas-200-Experimental.zip?raw=true)
+Use a R2 na cópia separada do projeto X2. Feche o Unity, extraia o ZIP e mescle a pasta Assets na raiz do projeto, substituindo os arquivos solicitados.
 
-Aplique o ZIP em uma cópia separada do projeto Unity. Extraia e mescle a pasta `Assets` na raiz dessa cópia.
+A revisão preserva os temas da base local Pistas.rar e corrige a compatibilidade de Sunstone League, Starlight Arena e WWE Superstars. Inclui tamanho compartilhado 200%, formação automática e faixa inferior reduzida. O pacote inicial fica mantido apenas como arquivo histórico.
 
-Abra **Pistas → Bolinhas grandes → Configuração e testes** para acessar a referência e os testes de 5, 20, 50 e 100 participantes.
+Abra **Pistas → Bolinhas grandes → Configuração e testes** para acessar a pista de referência e os testes com 5, 20, 50 e 100 participantes. Os quadros antigos ainda precisam de adaptação individual para o novo tamanho.
 
-O pacote contém uma primeira pista de referência. Os quadros anteriores precisam de revisão individual para o novo diâmetro.
-
-A compilação e as verificações de formação foram executadas externamente. A física e as corridas completas dependem de validação no Unity.
+Compilação externa de 127 scripts aprovada; a validação visual e física dentro do Unity ainda é necessária. Instruções completas no LEIA-ME.txt do ZIP.
